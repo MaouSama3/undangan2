@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Wedding of — Arif & Lestari</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ======================== LOADING SCREEN ======================== -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-content">
+        <div class="loading-monogram">A &amp; L</div>
+        <div class="loading-bar">
+          <div class="loading-bar-fill"></div>
+        </div>
+        <p class="loading-text">Preparing your invitation...</p>
+      </div>
+    </div>
+
+    <!-- ======================== COVER / LANDING ======================== -->
+    <section id="cover" class="cover">
+      <div class="cover-bg"></div>
+      <div class="cover-overlay"></div>
+      <div class="cover-particles" id="cover-particles"></div>
+
+      <div class="cover-content">
+        <p class="cover-subtitle">We Invite You To Celebrate</p>
+
+        <div class="cover-divider">
+          <span></span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M12 21C12 21 3 13.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 12 4.08 12 4.08C12 4.08 13.76 3 15.5 3C18.58 3 21 5.42 21 8.5C21 13.5 12 21 12 21Z"
+              stroke="currentColor"
+              stroke-width="1.5"
+              fill="none"
+            />
+          </svg>
+          <span></span>
+        </div>
+
+        <h1 class="cover-title">The Wedding of</h1>
+        <h2 class="cover-names">Arif &amp; Lestari</h2>
+
+        <div class="cover-divider">
+          <span></span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M12 21C12 21 3 13.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 12 4.08 12 4.08C12 4.08 13.76 3 15.5 3C18.58 3 21 5.42 21 8.5C21 13.5 12 21 12 21Z"
+              stroke="currentColor"
+              stroke-width="1.5"
+              fill="none"
+            />
+          </svg>
+          <span></span>
+        </div>
+
+        <div class="cover-guest-info">
+          <p class="cover-guest-label">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+          <p class="cover-guest-name" id="guest-name">Tamu Undangan</p>
+        </div>
+
+        <button
+          id="open-invitation"
+          class="btn-open"
+          aria-label="Open Invitation"
+        >
+          <span class="btn-shine"></span>
+          <span class="btn-text">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              style="margin-right: 8px"
+            >
+              <path
+                d="M5 3V19L12 15L19 19V3H5Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+            Open Invitation
+          </span>
+        </button>
+      </div>
+
+      <div class="cover-scroll-hint">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ======================== MAIN CONTENT ======================== -->
+    <main id="main-content" class="main-content hidden">
+      <!-- ===== HERO ===== -->
+      <section id="hero" class="section hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-reveal>
+          <p class="section-label">Save The Date</p>
+          <h1 class="hero-names">
+            Arif <span class="amp">&amp;</span> Lestari
+          </h1>
+          <p class="hero-date">Sabtu, 15 Februari 2025</p>
+          <div class="hero-divider">
+            <span></span
+            ><svg width="16" height="16" viewBox="0 0 24 24">
+              <path
+                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                fill="none"
+              /></svg
+            ><span></span>
+          </div>
+          <p class="hero-quote">
+            "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan
+            untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu
+            cenderung dan merasa tenteram kepadanya."
+          </p>
+          <p class="hero-source">— QS. Ar-Rum: 21 —</p>
+        </div>
+      </section>
+
+      <!-- ===== DETAILS ===== -->
+      <section id="details" class="section details">
+        <div class="section-container">
+          <div data-reveal>
+            <p class="section-label">Wedding Event</p>
+            <h2 class="section-title">Detail Acara</h2>
+            <div class="section-divider"><span></span></div>
+          </div>
+
+          <div class="details-grid">
+            <div class="detail-card" data-reveal data-delay="100">
+              <div class="detail-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="4"
+                    width="18"
+                    height="18"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M16 2V6M8 2V6M3 10H21"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <circle
+                    cx="12"
+                    cy="15"
+                    r="2"
+                    fill="currentColor"
+                    opacity="0.5"
+                  />
+                </svg>
+              </div>
+              <h3>Akad Nikah</h3>
+              <p class="detail-date">Sabtu, 15 Februari 2025</p>
+              <p class="detail-time">08:00 — 10:00 WIB</p>
+              <p class="detail-location">Masjid Al-Ikhlas</p>
+              <p class="detail-address">
+                Jl. Sudirman No. 123, Jakarta Selatan
+              </p>
+              <a href="#" class="btn-map" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <circle
+                    cx="12"
+                    cy="9"
+                    r="2.5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                </svg>
+                Lihat Peta
+              </a>
+            </div>
+
+            <div class="detail-card" data-reveal data-delay="200">
+              <div class="detail-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2C12 2 4 8 4 14C4 18.42 7.58 22 12 22C16.42 22 20 18.42 20 14C20 8 12 2 12 2Z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <path
+                    d="M8 14C8 14 10 17 12 17C14 17 16 14 16 14"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="2"
+                    fill="currentColor"
+                    opacity="0.5"
+                  />
+                </svg>
+              </div>
+              <h3>Resepsi</h3>
+              <p class="detail-date">Sabtu, 15 Februari 2025</p>
+              <p class="detail-time">11:00 — 14:00 WIB</p>
+              <p class="detail-location">Grand Ballroom Hotel Mulia</p>
+              <p class="detail-address">
+                Jl. Senayan, Kebayoran Baru, Jakarta Selatan
+              </p>
+              <a href="#" class="btn-map" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <circle
+                    cx="12"
+                    cy="9"
+                    r="2.5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                </svg>
+                Lihat Peta
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== COUNTDOWN ===== -->
+      <section id="countdown" class="section countdown">
+        <div class="countdown-bg"></div>
+        <div class="section-container">
+          <div data-reveal>
+            <p class="section-label">Counting Down</p>
+            <h2 class="section-title">Menuju Hari Bahagia</h2>
+            <div class="section-divider"><span></span></div>
+          </div>
+
+          <div class="countdown-grid" data-reveal>
+            <div class="countdown-item">
+              <span class="countdown-number" id="cd-days">00</span>
+              <span class="countdown-label">Hari</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-number" id="cd-hours">00</span>
+              <span class="countdown-label">Jam</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-number" id="cd-minutes">00</span>
+              <span class="countdown-label">Menit</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-number" id="cd-seconds">00</span>
+              <span class="countdown-label">Detik</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== GALLERY ===== -->
+      <section id="gallery" class="section gallery">
+        <div class="section-container">
+          <div data-reveal>
+            <p class="section-label">Our Moments</p>
+            <h2 class="section-title">Gallery</h2>
+            <div class="section-divider"><span></span></div>
+          </div>
+
+          <div class="gallery-grid" data-reveal>
+            <div class="gallery-item">
+              <div
+                class="gallery-img"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80&quot;);
+                "
+              ></div>
+              <div class="gallery-overlay">
+                <span>First Meet</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div
+                class="gallery-img"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80&quot;);
+                "
+              ></div>
+              <div class="gallery-overlay">
+                <span>Engagement</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div
+                class="gallery-img"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=80&quot;);
+                "
+              ></div>
+              <div class="gallery-overlay">
+                <span>Pre-Wedding</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div
+                class="gallery-img"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80&quot;);
+                "
+              ></div>
+              <div class="gallery-overlay">
+                <span>Together</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div
+                class="gallery-img"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80&quot;);
+                "
+              ></div>
+              <div class="gallery-overlay">
+                <span>Forever</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div
+                class="gallery-img"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&q=80&quot;);
+                "
+              ></div>
+              <div class="gallery-overlay">
+                <span>Love Story</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== RSVP / GUEST BOOK ===== -->
+      <section id="rsvp" class="section rsvp">
+        <div class="section-container">
+          <div data-reveal>
+            <p class="section-label">RSVP</p>
+            <h2 class="section-title">Konfirmasi Kehadiran</h2>
+            <div class="section-divider"><span></span></div>
+            <p class="section-desc">
+              Mohon konfirmasi kehadiran Anda untuk membantu kami mempersiapkan
+              acara dengan lebih baik.
+            </p>
+          </div>
+
+          <div class="rsvp-wrapper">
+            <!-- Form -->
+            <div class="rsvp-form-container" data-reveal>
+              <form id="rsvp-form" class="rsvp-form" novalidate>
+                <div class="form-group">
+                  <label for="guest-name-input">Nama Lengkap</label>
+                  <input
+                    type="text"
+                    id="guest-name-input"
+                    name="name"
+                    placeholder="Masukkan nama Anda"
+                    required
+                  />
+                  <span class="form-error" id="error-name"
+                    >Nama tidak boleh kosong</span
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="guest-count-input">Jumlah Tamu</label>
+                  <select id="guest-count-input" name="count" required>
+                    <option value="">Pilih jumlah tamu</option>
+                    <option value="1">1 Orang</option>
+                    <option value="2">2 Orang</option>
+                    <option value="3">3 Orang</option>
+                    <option value="4">4 Orang</option>
+                    <option value="5">5 Orang</option>
+                  </select>
+                  <span class="form-error" id="error-count"
+                    >Pilih jumlah tamu</span
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label>Kehadiran</label>
+                  <div class="attendance-options">
+                    <label class="attendance-radio">
+                      <input
+                        type="radio"
+                        name="attendance"
+                        value="hadir"
+                        required
+                      />
+                      <span class="radio-custom"></span>
+                      <span class="radio-label">✅ Hadir</span>
+                    </label>
+                    <label class="attendance-radio">
+                      <input
+                        type="radio"
+                        name="attendance"
+                        value="tidak-hadir"
+                      />
+                      <span class="radio-custom"></span>
+                      <span class="radio-label">❌ Tidak Hadir</span>
+                    </label>
+                  </div>
+                  <span class="form-error" id="error-attendance"
+                    >Pilih status kehadiran</span
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="guest-message-input"
+                    >Ucapan &amp; Doa
+                    <span style="opacity: 0.5; font-size: 0.8em"
+                      >(Opsional)</span
+                    ></label
+                  >
+                  <textarea
+                    id="guest-message-input"
+                    name="message"
+                    rows="4"
+                    placeholder="Tuliskan ucapan dan doa untuk kedua mempelai..."
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                  <span class="btn-shine"></span>
+                  <span class="btn-text">Kirim Ucapan</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Guest Messages List -->
+            <div class="rsvp-messages" data-reveal data-delay="200">
+              <h3 class="messages-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M21 15C21 15.53 20.79 16.04 20.41 16.41C20.04 16.79 19.53 17 19 17H7L3 21V5C3 4.47 3.21 3.96 3.59 3.59C3.96 3.21 4.47 3 5 3H19C19.53 3 20.04 3.21 20.41 3.59C20.79 3.96 21 4.47 21 5V15Z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                </svg>
+                Ucapan &amp; Doa
+              </h3>
+              <div id="messages-list" class="messages-list">
+                <!-- Messages will be injected here -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FOOTER ===== -->
+      <footer id="footer" class="footer">
+        <div class="footer-content" data-reveal>
+          <div class="footer-divider">
+            <span></span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 21C12 21 3 13.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 12 4.08 12 4.08C12 4.08 13.76 3 15.5 3C18.58 3 21 5.42 21 8.5C21 13.5 12 21 12 21Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+            <span></span>
+          </div>
+
+          <h2 class="footer-names">Arif &amp; Lestari</h2>
+          <p class="footer-thanks">
+            Terima kasih atas kehadiran dan doa restu Anda
+          </p>
+
+          <div class="footer-date">15 . 02 . 2025</div>
+
+          <div class="footer-credit">
+            <p>Created with ♥ — Premium Digital Invitation</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ======================== FLOATING MUSIC BUTTON ======================== -->
+    <button
+      id="music-toggle"
+      class="music-toggle hidden"
+      aria-label="Toggle Music"
+    >
+      <div class="music-icon music-icon--play">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <rect
+            x="3"
+            y="3"
+            width="18"
+            height="18"
+            rx="4"
+            stroke="currentColor"
+            stroke-width="1.5"
+            fill="none"
+          />
+          <polygon points="10,8 16,12 10,16" fill="currentColor" />
+        </svg>
+      </div>
+      <div class="music-icon music-icon--pause">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <rect
+            x="3"
+            y="3"
+            width="18"
+            height="18"
+            rx="4"
+            stroke="currentColor"
+            stroke-width="1.5"
+            fill="none"
+          />
+          <rect x="9" y="8" width="2" height="8" fill="currentColor" />
+          <rect x="13" y="8" width="2" height="8" fill="currentColor" />
+        </svg>
+      </div>
+      <div class="music-bars">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </button>
+
+    <!-- ======================== AUDIO ======================== -->
+    <audio id="bg-music" loop preload="auto">
+      <source
+        src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <!-- ======================== JAVASCRIPT ======================== -->
+    <script src="script.js"></script>
+  </body>
+</html>

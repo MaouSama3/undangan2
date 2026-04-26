@@ -1,0 +1,7 @@
+﻿Langkah,Aksi
+1,"Buat folder baru, simpan 3 file di atas ("index.html", "style.css", "script.js)
+2,Buka index.html di browser
+3,Test parameter tamu: index.html?to=Budi+Santoso
+4,Ganti musik: ubah URL di tag <audio> di index.html
+5,Ganti foto gallery: ubah URL di style background-image
+6,Ganti tanggal: ubah CONFIG.eventDate di script.js
